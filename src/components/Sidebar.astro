@@ -1,0 +1,44 @@
+---
+// 侧边栏组件
+---
+
+<aside class="sidebar">
+  <!-- 个人信息 -->
+  <div class="widget profile-widget">
+    <img 
+      src="/avatar.jpg" 
+      alt="头像" 
+      class="profile-avatar"
+      onerror="this.src='https://via.placeholder.com/100'"
+    />
+    <div class="profile-name">Gloria</div>
+    <div class="profile-bio">Amor Fati.</div>
+    
+    <div class="social-links">
+      <a href="https://github.com/Gloriainsight" target="_blank" rel="noopener">GitHub</a>
+
+    </div>
+  </div>
+
+  <!-- 分类 -->
+  <div class="widget">
+    <h3>分类</h3>
+    <ul>
+      <li><a href="/spanish"><span>📚 西班牙语学习</span><span class="count">0</span></a></li>
+      <li><a href="/works"><span>✨ 创作</span><span class="count">0</span></a></li>
+      <li><a href="/industry"><span>📰 信息输入</span><span class="count">0</span></a></li>
+      <li><a href="/essays"><span>✍️ 随笔</span><span class="count">0</span></a></li>
+    </ul>
+  </div>
+
+  <!-- 标签云 -->
+  <div class="widget">
+    <h3>标签</h3>
+    <div class="tag-cloud">
+      <a href="/tags/语法" class="tag">语法</a>
+      <a href="/tags/词汇" class="tag">词汇</a>
+      <a href="/tags/写作" class="tag">写作</a>
+      <a href="/tags/思考" class="tag">思考</a>
+    </div>
+  </div>
+</aside>

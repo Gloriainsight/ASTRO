@@ -1,0 +1,51 @@
+---
+import Sidebar from '../components/Sidebar.astro';
+import '../styles/maupassant.css';
+
+interface Props {
+  title: string;
+}
+
+const { title } = Astro.props;
+const SITE_TITLE = 'Gloriainsights';
+---
+
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{title} - {SITE_TITLE}</title>
+  
+  <!-- 字体 -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600&family=Noto+Sans+SC:wght@400;600&display=swap" rel="stylesheet">
+  
+  <link rel="icon" type="image/svg+xml" href="/favicon.svg">
+</head>
+<body>
+  <!-- 顶部导航 -->
+  <header class="site-header">
+    <nav class="site-nav">
+      <a href="/" class="site-title">{SITE_TITLE}</a>
+      <div class="nav-links">
+        <a href="/">首页</a>
+        <a href="/spanish">西班牙语</a>
+        <a href="/works">创作</a>
+        <a href="/industry">信息输入</a>
+        <a href="/essays">随笔</a>
+      </div>
+    </nav>
+  </header>
+
+  <!-- 主内容区 -->
+  <div class="site-container">
+    <main class="main-content">
+      <slot />
+    </main>
+    
+    <Sidebar />
+  </div>
+</body>
+</html>
